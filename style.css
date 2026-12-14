@@ -39,13 +39,16 @@ button {
     box-shadow: 0 4px 0 var(--color-outline);
 }
 button:active {
-    box-shadow: none;
+    box-shadow: 0 4px 0 var(--color-outline);
     transform: translateY(4px);
 }
 textarea {
     resize: none;
     font-family: sans-serif;
     scrollbar-width: none;
+    width: 32rem;
+    height: 10rem;
+    text-align: center;
 }
 footer {
     background-color: var(--color-bg-in);
