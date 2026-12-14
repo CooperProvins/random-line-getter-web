@@ -21,6 +21,31 @@ body {
 main {
     flex: 1;
     background-color: var(--color-bg-base);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+.largeElement {
+    font-size: large;
+    padding: 1rem;
+    outline: 0.rem solid var(--color-outline);
+    border:none;
+    border-radius: 1rem;
+    background: var(--color-bg-in);
+}
+button {
+    box-shadow: 0 4px 0 var(--color-outline);
+}
+button:active {
+    box-shadow: none;
+    transform: translateY(4px);
+}
+textarea {
+    resize: none;
+    font-family: sans-serif;
+    scrollbar-width: none;
 }
 footer {
     background-color: var(--color-bg-in);
