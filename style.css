@@ -46,9 +46,7 @@ textarea {
     resize: none;
     font-family: sans-serif;
     scrollbar-width: none;
-    width: 32rem;
-    height: 10rem;
-    text-align: center;
+    width: fit-content;
 }
 footer {
     background-color: var(--color-bg-in);
