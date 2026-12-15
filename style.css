@@ -3,10 +3,11 @@
     --color-bg-base-top: #292E3B;
     
     --color-bg-in: #d3d3d3;
-    --color-bg-in2: #6c6c6c;
+    --color-bg-in2: #202020;
 
     --color-outline: black;
-    --color-text: black;
+    --color-text-dark: black;
+    --color-text-light: white;
 }
 html, body{
     min-height: 100vh;
@@ -17,7 +18,7 @@ body {
     display: flex;
     flex-direction: column;
     font-family: Helvetica, sans-serif;
-    color: var(--color-text);
+    color: var(--color-text-dark);
 }
 main {
     flex: 1;
@@ -52,11 +53,11 @@ textarea {
 }
 footer {
     background-color: var(--color-bg-base-top);
-    color: white;
+    color: var(--color-text-light);
     font-weight: normal;
     height: 50px;
     text-align: center;
 }
 a {
-    color: var(--color-text);
+    color: var(--color-text-light);
 }
