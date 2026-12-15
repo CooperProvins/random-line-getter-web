@@ -22,8 +22,18 @@ body {
 }
 main {
     flex: 1;
+    
     background-color: var(--color-bg-bottom);
-    background-image: linear-gradient(to top, var(--color-bg-base-bottom), var(--color-bg-base-top));
+    background-image: 
+        radial-gradient(white, rgba(255,255,255,0.2) 2px, transparent 5px),
+        radial-gradient(white, rgba(255,255,255,0.15) 1px, transparent 4px),
+        radial-gradient(white, rgba(255,255,255,0.1) 2px, transparent 6px),
+        radial-gradient(rgba(255,255,255,0.4), rgba(255,255,255,0.1) 2px, transparent 5px),
+        linear-gradient(to top, var(--color-bg-base-bottom), var(--color-bg-base-top));
+    background-size: 550px 550px, 350px 350px, 250px 250px, 150px 150px, cover;
+    background-position: 0 0, 40px 60px, 130px 270px, 70px 100px, center;
+    background-repeat: repeat, repeat, repeat, repeat, no-repeat;
+    
     display: flex;
     justify-content: center;
     align-items: center;
