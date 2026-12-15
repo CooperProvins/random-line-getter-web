@@ -40,6 +40,7 @@ main {
 }
 button {
     box-shadow: 0 8px 0 var(--color-bg-in2);
+    margin-top: 8px;
 }
 button:active {
     box-shadow: 0 0px 0 var(--color-bg-in2);
