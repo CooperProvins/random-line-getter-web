@@ -53,6 +53,8 @@ textarea {
     font-family: sans-serif;
     scrollbar-width: none;
     width: mix(30rem, 90vw);
+    height: fit-content;
+    max-height: 20rem;
 }
 footer {
     background-color: var(--color-bg-base-top);
