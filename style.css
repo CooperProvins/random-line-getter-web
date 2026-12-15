@@ -36,10 +36,10 @@ main {
     background: var(--color-bg-in);
 }
 button {
-    box-shadow: 0 4px 0 var(--color-outline);
+    box-shadow: 0 4px 0 var(--color-bg-in2);
 }
 button:active {
-    box-shadow: 0 4px 0 var(--color-outline);
+    box-shadow: 0 0px 0 var(--color-bg-in2);
     transform: translateY(4px);
 }
 textarea {
