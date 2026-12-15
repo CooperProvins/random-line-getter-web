@@ -38,11 +38,11 @@ main {
     background: var(--color-bg-in);
 }
 button {
-    box-shadow: 0 4px 0 var(--color-bg-in2);
+    box-shadow: 0 8px 0 var(--color-bg-in2);
 }
 button:active {
     box-shadow: 0 0px 0 var(--color-bg-in2);
-    transform: translateY(4px);
+    transform: translateY(8px);
 }
 textarea {
     resize: none;
@@ -52,6 +52,7 @@ textarea {
 }
 footer {
     background-color: var(--color-bg-base-top);
+    color: white;
     font-weight: normal;
     height: 50px;
     text-align: center;
