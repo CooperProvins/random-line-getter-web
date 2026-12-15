@@ -23,7 +23,7 @@ body {
 main {
     flex: 1;
     
-    background-color: var(--color-bg-bottom);
+    background-color: var(--color-bg-base-bottom);
     background-image: linear-gradient(to top, var(--color-bg-base-bottom), var(--color-bg-base-top));
     
     display: flex;
