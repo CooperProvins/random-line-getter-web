@@ -5,9 +5,11 @@ function buttonClick() {
         if (chosenLine === null) {
             chosenLine = document.createElement("p");
             chosenLine.id = "chosenLine";
-            chosenLine.className = "largeElement";
+            chosenLine.classList.add("largeElement");
+            chosenLine.classList.add("shadow");
+            chosenLine.classList.add("pop-In")
         }
         chosenLine.innerText = lineList[Math.floor(Math.random()*lineList.length)];
         document.getElementsByTagName("main")[0].appendChild(chosenLine)
-    };
+    }
 }

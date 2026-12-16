@@ -8,6 +8,8 @@
     --color-outline: black;
     --color-text-dark: black;
     --color-text-light: white;
+
+    --style-customDropShadow: 0 0 12px 0 rgba(0,0,0,0.5);
 }
 html, body{
     min-height: 100vh;
@@ -36,25 +38,37 @@ main {
     font-size: large;
     padding: 1rem;
     outline: 0.rem solid var(--color-outline);
-    border:none;
+    border: none;
     border-radius: 1rem;
     background: var(--color-bg-in);
 }
+.shadow {
+    box-shadow: var(--style-customDropShadow);
+}
 button {
-    box-shadow: 0 8px 0 var(--color-bg-in2);
+    box-shadow: 0 8px 0 var(--color-bg-in2), var(--style-customDropShadow);
     margin-top: 8px;
 }
 button:active {
-    box-shadow: 0 0px 0 var(--color-bg-in2);
+    box-shadow: var(--style-customDropShadow);
     transform: translateY(8px);
 }
 textarea {
     resize: none;
     font-family: sans-serif;
     scrollbar-width: none;
-    width: mix(30rem, 90vw);
-    height: fit-content;
-    max-height: 20rem;
+    
+    --style-naturalTextArea-width: min(20rem, 80vw);
+    --style-naturalTextArea-height: min(2.5rem, 60vh);
+    
+    width: var(--style-naturalTextArea-width);
+    height: var(--style-naturalTextArea-height);
+    
+    transition: width 1s ease, height 1s ease;
+}
+textarea:focus {
+    width: min(30rem, 80vw);
+    height: min(30rem, 60vh);
 }
 footer {
     background-color: var(--color-bg-base-top);
@@ -65,4 +79,16 @@ footer {
 }
 a {
     color: var(--color-text-light);
+}
+
+.pop-In {
+    animation: popIn 0.4s cubic-bezier(.5,.34,0,1.47);
+}
+@keyframes popIn {
+    from {
+        transform: scale(0.9);
+    }
+    to {
+        transform: scale(1);
+    }
 }
