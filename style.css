@@ -41,6 +41,7 @@ main {
     border: none;
     border-radius: 1rem;
     background: var(--color-bg-in);
+    max-width: 80vw;
 }
 .shadow {
     box-shadow: var(--style-customDropShadow);
